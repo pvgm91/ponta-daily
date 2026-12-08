@@ -340,74 +340,71 @@
   const TASKS = {
     Pedro: {
       EFFICIENCY: [
-        { client: 'Nelore Confiança', desc: 'C-01: só a 1802 pesa desde 03/12 (a 1803 está fechada) — acompanhar e conferir a calibração da 1802. C-02: cocho 1800 travado ~2h (20h08–22h14).', priority: '🔴' },
-        { client: 'Canaa', desc: 'A0009: as plataformas 4255 e 4256 ficaram sem pesagem ontem (último dado em 05/12; vinham abrindo até +7,5% / −6,9%; ver gráfico); A0006: cocho 1527 com 0,1x a mediana (10 vs 138 kg) e sem trato registrado, T0 de 7,4% no cocho (mais no 1526); A0004: T0 de 7,4% no cocho (mais no 5030); A0005: cocho 1524 com 0,3x a mediana (36 vs 114 kg); A0008: cocho 1535 segue com 0 kg e sem trato — verificar.', priority: '🔴' },
-        { client: 'JBJ', desc: 'Ontem os 8 cochos do INTERGADO 01 (3743 a 3750) e 6 dos 8 do INTERGADO 03 (3723 a 3728) ficaram sem dado, assim como as plataformas do INTERGADO 02, 03 e 04 — último dado em 05/12; na sexta o Ruhan avisou que o Nelson mexeria no cocho à tarde. INTERGADO 02: 3756 com 2,0x a mediana (295 vs 145 kg), 3760 com 1 kg e sem trato, 3759 travado ~3h10 (16h36–17h42 e 21h52–24h) — verificar.', priority: '🔴' },
-        { client: 'Santa Fé', desc: 'INTERGADO 02: cocho 4902 travado ~5h20 ontem (7h43–13h49, em 3 trechos) — verificar.', priority: '🔴' },
-        { client: 'Nelore Mafra', desc: '5º dia sem comunicação (sem dado desde 02/12). O Edgar disse que a fazenda recebe wifi na terça (08/12) e na quarta (09/12) vamos instalar o nosso modem; o cliente diz que os equipamentos estão ligados — acompanhar a instalação na quarta, por enquanto nada a ser feito.', priority: '🔴' },
-        { client: 'Calidad', desc: 'CR02: 5 cochos travaram ontem: 1698 em 3 trechos (~3h45: 11h14–12h25, 17h02–18h15 e 19h55–21h13), 1694 ~1h35 (16h50–18h24), 1697 ~1h30 (12h13–13h44), 1695 ~1h10 (10h57–12h06) e 1693 ~1h (17h51–18h54) — verificar.', priority: '🔴' },
-        { client: 'Eldorado', desc: 'RB 02: 2274 com 3,8x a mediana (557 vs 145 kg; era 3,0x), 2279 travado ~6h (1h24–6h28 e 18h27–19h29) e 2273 travado ~2h05 (21h54–24h) — verificar. Plataformas 2281 a 2284: seguem alinhadas entre si, mas a calibração no patamar mais alto (desde 27/11) ainda está para conferir.', priority: '🔴' },
-        { client: 'Baviera', desc: '13: cocho 2334 travado ~9h40 (1h49–5h50 e 17h49–24h) e 2332 ~5h50 (17h58–23h50) — verificar.', priority: '🔴' },
+        { client: 'Nelore Confiança', desc: 'C-01: só a 1802 pesa (a 1803 está fechada desde 03/12). C-02: o cocho 1800 travou em 3 trechos ontem (~5h: 10h45–13h12, 17h14–18h27 e 19h31–20h57; era ~2h) — verificar.', priority: '🔴' },
+        { client: 'Canaa', desc: 'A0009: as plataformas 4255 e 4256 seguem sem pesagem; A0005: cocho 1524 parado desde 06/12; A0008: cocho 1535 segue com 0 kg e sem trato; A0004: T0 de 6,6% no cocho (mais no 1520) — verificar.', priority: '🔴' },
+        { client: 'JBJ', desc: 'Seguem sem dado (último em 05/12): os 8 cochos do INTERGADO 01, 6 dos 8 do INTERGADO 03 e as plataformas do INTERGADO 02, 03 e 04. INTERGADO 02: cocho 3760 parado desde 06/12, 3762 com 0,4x a mediana (60 vs 157 kg) e 3759 travado ~9h (1h24–3h10, 4h48–9h26 e 21h12–24h) — verificar.', priority: '🔴' },
+        { client: 'Santa Fé', desc: 'INTERGADO 02: cocho 4902 travou de novo (~1h45: 11h29–13h12) — verificar.', priority: '🔴' },
+        { client: 'Nelore Mafra', desc: '6º dia sem comunicação (sem dado desde 02/12). A fazenda recebe o wifi hoje (08/12) e amanhã (09/12) instalamos o nosso modem — acompanhar a instalação.', priority: '🔴' },
+        { client: 'Eldorado', desc: 'RB 02: os travamentos pioraram: 2273 ~10h25 (2h35–10h45 e 21h26–23h40), 2279 ~8h em 5 trechos (entre 9h25 e 21h13) e 2275 ~1h50 (8h33–10h25); 2274 com 2,6x a mediana (352 vs 134 kg; era 3,8x) — verificar. Plataformas 2281 a 2284: a calibração no patamar mais alto (desde 27/11) ainda está para conferir.', priority: '🔴' },
+        { client: 'Baviera', desc: 'Curral 11: cochos 2319 e 2320 parados desde 06/12; Curral 13: 2332 com 0,1x a mediana (23 vs 152 kg), sem trato e travado 0h01–5h34, e 2334 travado ~7h10 (1h23–4h59, 15h53–18h23 e 20h04–21h07) — verificar.', priority: '🔴' },
       ],
       BEEF: [
-        { client: 'Varginha', desc: 'Lote 6 segue sem pesagem (4364 desde 30/11) e Lote 8 sem plataforma (4362 desde 25/11, 12º dia); as plataformas dos Lotes 3 (3317), 4 (3316), 5 (4361) e 7 (4363) estão sem pesagem desde 04/12. Limpeza dos currais e eletricista (possível cabo de clock rompido) — acompanhar.', priority: '🔴' },
+        { client: 'Varginha', desc: 'Lote 6 sem pesagem desde 30/11 (4364) e Lotes 3 (3317), 4 (3316), 5 (4361) e 7 (4363) sem pesagem desde 04/12 — limpeza dos currais e eletricista (possível cabo de clock rompido); acompanhar. Resolveu: o Lote 8 voltou a pesar (4362).', priority: '🔴' },
+        { client: 'Frisia', desc: 'B6 segue sem nenhum dado desde 26/11 (12º dia); B8 piorou para 9 de 81 (4704 oscilando sem parar e T0 de 92% na plataforma; 5 TAGs pendentes); B7 com 41 de 63 e a 4705 segue ~58% acima da 4706 (estável desde 28/11). O Edgar disse que a equipe ia visitor a fazenda hoje (08/12) — acompanhar a visita.', priority: '🔴' },
       ],
       SCIENCE: [
-        { client: 'CMA', desc: 'Fazenda inteira sem dado desde 30/11 (7º dia; segue sem dado hoje) — o coletor novo está em andamento. Acompanhar a instalação do novo coletor.', priority: '🔴' },
-        { client: 'Cachoeira 2B', desc: 'Lactação 01: cocho 2198 parado ontem (último dado em 05/12; vinha travando) — verificar.', priority: '🔴' },
-        { client: 'UFV DZO', desc: 'Animal Housing G1 com T0 de 20,0% no cocho, 15,6% no bebedouro e 21% na plataforma — verificar.', priority: '🔴' },
-        { client: 'IZ Nutrição', desc: 'Currais 01 e 02 sem nenhum dado ontem, com a fazenda conectada; último dado em 05/12; segue sem dado hoje; Curral 04 com T0 de 6,3% no cocho (mais no 3212) — verificar.', priority: '🔴' },
-        { client: 'UFPEL', desc: 'Porta 5032 com 77 alertas de falha ontem (eram 54) e 2520 com 32 — verificar.', priority: '🔴' },
-        { client: 'Campanelli', desc: 'EX.C 10: cocho 1995 travado ~8h30 (11h18–14h46 e 17h46–22h46); EX.B 1: T0 de 5,3% no cocho (mais no 1997) — verificar.', priority: '🔴' },
-        { client: 'DSM Pasto', desc: 'Currais 1 a 4 pararam de transmitir entre 17h04 e 19h23 de ontem e seguem sem dado hoje; Curral 6 com T0 de 39% na plataforma — verificar. Novo contato na DSM: Luís Felipe Lacerda.', priority: '🔴' },
+        { client: 'CMA', desc: 'Fazenda inteira sem dado desde 30/11 (8º dia; segue sem dado hoje) — acompanhar a instalação do novo coletor.', priority: '🔴' },
+        { client: 'Cachoeira 2B', desc: 'Lactação 01: cocho 2198 com 0 kg ontem (vinha travando/parado) e 2195, 2196 e 2197 também sem trato registrado — verificar.', priority: '🔴' },
+        { client: 'Campanelli', desc: 'EX.C 10: cocho 1995 travado ~9h (1h31–10h29) e T0 de 6,1% no cocho (mais no 1995); 1999 travado ~3h40 (19h26–23h06) — verificar.', priority: '🔴' },
+        { client: 'DSM Pasto', desc: 'Os Currais 1 e 2 pararam de novo ontem (16h00 e 19h36) e só voltaram de madrugada (5h27 e 0h22) — verificar.', priority: '🔴' },
         { client: 'UFSM', desc: 'Bebedouro/plataforma 4688 segue sem dado desde 02/12 — verificar.', priority: '🔴' },
       ],
       SUÍNOS: [
-        { client: 'NUFSUI', desc: 'Gestação Baia 01 com T0 de 100% na plataforma (nenhuma pesagem identificada) e 7 animais sem dado ontem — verificar a leitura de TAG.', priority: '🟡' },
+        { client: 'NUFSUI', desc: 'Gestação Baia 01: T0 caiu para 59% na plataforma (era 100%) e o curral parou às 16h18, voltando à 0h28 — verificar a leitura de TAG.', priority: '🟡' },
       ],
     },
     Edgar: {
       EFFICIENCY: [
-        { client: 'Warren Farm', desc: 'PEN 04: as plataformas seguem divergindo desde 28/11 (2567 com +9,9% e 2566 com −9,0% ontem; ver gráfico) — conferir a calibração.', priority: '🔴' },
-        { client: 'Nelore Confiança', desc: 'A fazenda quer terminar esta prova (a última do ano; a próxima só em abril) antes de corrigir o concreto — marcar a reunião de análise das correções.', priority: '🔴' },
-        { client: 'Tarlim', desc: 'C01 e C02 seguem com animais chegando sem prova. O Adriano ficou de mandar a planilha no fim do dia de sexta — chegou?', priority: '🟡' },
-      ],
-      BEEF: [
-        { client: 'Frisia', desc: 'B6 segue sem nenhum dado desde 26/11 (11º dia; plataformas 4707 e 4708 paradas); B8 com 38 de 81 (4704 oscilando sem parar e T0 de 88%; 18 TAGs pendentes); B7 com 41 de 63 e a 4705 segue ~59% acima da 4706 (696 vs 469 kg de mediana ontem; estável desde 27/11; ver gráfico). Programar a visita técnica que ficou de ser feita nesta semana.', priority: '🔴' },
+        { client: 'Warren Farm', desc: 'PEN 04: as plataformas seguem divergindo desde 28/11 (2567 com +11,8% e 2566 com −10,5% ontem) — conferir a calibração. Segue aguardando o Rhys, que disse não estar preocupado com as balanças.', priority: '🟡' },
+        { client: 'Nelore Confiança', desc: 'Reunião de análise das correções: o cliente foi cobrado de novo ontem — acompanhar.', priority: '🔴' },
+        { client: 'Tarlim', desc: 'Planilha da nova prova: o Adriano foi cobrado de novo ontem — acompanhar.', priority: '🟡' },
       ],
       SCIENCE: [
-        { client: 'Water Beef', desc: 'A fazenda parou às 18h01 de ontem e voltou hoje às 3h17 — mesmo padrão (bateria do painel solar). Acompanhar o Rodrigo na compra da bateria.', priority: '🔴' },
+        { client: 'Water Beef', desc: 'Ontem a fazenda não parou de transmitir, mas a bateria segue em investigação: o Rodrigo trocou a bateria na quarta sem resolver e foi pedido para ele conferir o fusível — acompanhar.', priority: '🔴' },
       ],
     },
     Giovana: {
       EFFICIENCY: [
-        { client: 'Tarlim', desc: 'C01 e C02 seguem com animais chegando sem prova — cadastrar a prova assim que a planilha do Adriano vier.', priority: '🟡' },
-        { client: 'Irmãos Tonetto', desc: 'Cocho 1409 com 0,3x a mediana (17 vs 65 kg) — verificar.', priority: '🟡' },
+        { client: 'Tarlim', desc: 'C01 (56 animais) e C02 (61) seguem com animais chegando sem prova — cadastrar a prova assim que a planilha vier.', priority: '🟡' },
+        { client: 'Agropecuária HB', desc: 'INTERGADO 04: 34 animais, todos novos, chegando desde 05/12. A prova anterior terminou em 26/10 com outro lote — verificar se começaram prova nova.', priority: '🟡' },
+        { client: 'Santa Fé', desc: 'Os dados de ontem seguem com o INTERGADO 01 com 43 de 48 e o INTERGADO 02 com 46 de 43 — conferir se o cadastro já foi corrigido no sistema.', priority: '🔴' },
       ],
       BEEF: [
-        { client: 'Agroporto', desc: 'Ontem 5 dos 6 currais pioraram: E10 com 65 de 79, E11 com 65 de 80, E12 com 69 de 85, F11 com 66 de 79, F12 com 70 de 81 e F10 com 75 de 80 (10 a 16 sem dado por curral; 4 TAGs pendentes) — conferir com a Naruana.', priority: '🟡' },
-        { client: 'São Miguel', desc: '3 TAGs pendentes — acompanhar.', priority: '🟡' },
-        { client: 'Santa Tereza', desc: 'Fazenda sem comunicação — acompanhar.', priority: '🟡' },
+        { client: 'Agroporto', desc: '8 TAGs pendentes — conferir com a Naruana.', priority: '🟡' },
+        { client: 'São Miguel', desc: 'A fazenda parou de transmitir às 17h05 de ontem e segue sem dado hoje — verificar. 35 de 30 animais com dado e 4 TAGs pendentes — acompanhar.', priority: '🔴' },
+        { client: 'Santa Tereza', desc: 'Fazenda sem dado desde 06/12 (plataforma 2909) — acompanhar.', priority: '🔴' },
       ],
       SCIENCE: [
-        { client: 'UFRGS', desc: 'Confinamentos Experimentais 2 e 3 pararam de transmitir às 2h18 e 2h51 de ontem e seguem sem dado hoje (cocho 1086 parado) — verificar.', priority: '🟡' },
-        { client: 'DSM Confinamento', desc: 'Sem dado desde 02/12. O Tobias terminou o experimento e saiu da DSM; o Edgar deixou recado com o Josivaldo — encerrar a prova quando ele confirmar a saída dos animais.', priority: '🟡' },
-        { client: 'Campus USP Fernando Costa', desc: 'Curral 01 com T0 de 11,0% no bebedouro e 22% na plataforma; Curral 03 com cocho 4043 a 0,3x a mediana (22 vs 79 kg) — verificar.', priority: '🔴' },
-        { client: 'UNESP Jaboticabal', desc: 'C-04: cocho 2862 com 0,2x a mediana (15 vs 63 kg) — verificar.', priority: '🟡' },
-        { client: 'UFSM', desc: 'T0 de 9,2% no cocho é de retirada de sobra (8h) — orientar o cliente.', priority: '🔴' },
+        { client: 'Embrapa Caprinos e Ovinos', desc: 'Fazer o cadastro do experimento novo do cliente.', priority: '🟡' },
+        { client: 'UFRGS', desc: 'Conf. 2: cocho 1086 com 0,4x a mediana (31 vs 87 kg) — verificar (segue no processo).', priority: '🟡' },
+        { client: 'DSM Confinamento', desc: 'Sem dado desde 02/12 (experimento encerrado) — encerrar a prova.', priority: '🟡' },
+        { client: 'DSM Pasto', desc: 'Curral 3 com 20 de 16 animais e 9 TAGs pendentes nos currais — conferir o cadastro.', priority: '🔴' },
+        { client: 'Campus USP Fernando Costa', desc: 'Curral 01: cocho 4033 travado ~8h40 (10h40–17h44 e 19h09–20h46) — verificar.', priority: '🔴' },
+        { client: 'UNESP Jaboticabal', desc: 'C-04: cocho 2862 segue com 0,2x a mediana (15 vs 83 kg); o cliente foi avisado e vai calibrar — acompanhar.', priority: '🔴' },
       ],
     },
     Camila: {
       EFFICIENCY: [
-        { client: 'Santa Fé', desc: 'INTERGADO 01 com 43 de 48 e INTERGADO 02 com 46 de 43 animais com dado — acompanhar.', priority: '🔴' },
-        { client: 'Nelore Uruçu', desc: 'Curral 02 com 2 TAGs pendentes; Curral 01 com 2 animais sem dado e 1 que apareceu no Curral 02 (animais trocando de curral) — conferir com o Reginaldo.', priority: '🟡' },
-        { client: 'Baviera', desc: 'Animais: 11 com 47 de 48, 12 com 50 de 48, 13 com 45 de 49 e 14 com 49 de 47 (troca 11↔12 e 13↔14; 3 TAGs pendentes) — conferir (aguardando a fazenda). Relatório semanal não enviado por causa dessas pendências.', priority: '🔴' },
-      ],
-      SCIENCE: [
-        { client: 'PROJETOPAC', desc: 'Curral 03 com 13 de 14 animais com dado (aguardando a fazenda colocar a TAG) — acompanhar.', priority: '🟡' },
+        { client: 'Nelore Uruçu', desc: 'Curral 01 com 2 animais sem dado e 1 que apareceu no Curral 02; Curral 02 com 15 de 14 e 2 TAGs pendentes (animais trocando de curral) — conferir com o Reginaldo (sem resposta ontem).', priority: '🟡' },
+        { client: 'Baviera', desc: 'Alinhar as pendências de animais com o Bruno.', priority: '🔴' },
       ],
     },
-    Paulo: {},
+    Paulo: {
+      SCIENCE: [
+        { client: 'IZ Nutrição', desc: 'O Edgar mandou ontem os arquivos do cartão SD — conferir a diferença de consume entre GAD e SI.', priority: '🟡' },
+        { client: 'UFPEL', desc: 'Atualizar o croqui do nosso dashboard.', priority: '🟡' },
+      ],
+    },
   };
 
   const STATUS_OPTIONS = [
