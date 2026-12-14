@@ -339,18 +339,16 @@
   const TASKS = {
     Pedro: {
       EFFICIENCY: [
-        { client: 'Nelore Confiança', desc: 'C-01: a plataforma 1803 segue sem pesagem desde 03/12 (11º dia; só a 1802 pesa); manutenção combinada pelo Edgar com o cliente para fevereiro, antes da nova safra (março). C-02: cocho 1800 travado ~4h15 (1h57–3h03, 17h25–18h59 e 19h07–20h43) — verificar.', priority: '🔴' },
+        { client: 'Nelore Confiança', desc: 'C-01: a plataforma 1803 segue sem pesagem desde 03/12 (11º dia; só a 1802 pesa); manutenção combinada com o cliente para fevereiro, antes da nova safra (março) — acompanhar a manutenção combinada para fevereiro; C-02: cocho 1800 travado ~4h15 (1h57–3h03, 17h25–18h59 e 19h07–20h43) — verificar', priority: '🔴' },
         { client: 'Canaa', desc: 'Seguem: A0007 com os cochos 1531 (1 kg) e 1532 (8 kg) sem trato e o 1530 com 3,1x a mediana (137 vs 44 kg), A0002 com T0 de 29,3% no cocho (mais no 1511); A0004 com o 1520 a 0,4x a mediana e travado ~12h20 (4h48–7h30 e 8h09–17h46); A0011 com plataformas 4259 +5,7% / 4260 −5,4% (28 animais) e o 4252 a 0,2x a mediana — verificar com o técnico o que ficou pendente da visita.', priority: '🔴' },
         { client: 'JBJ', desc: 'INTERGADO 02: o 3756 piorou para 8,0x a mediana (1.129 vs 142 kg; era 5,5x) —. INTERGADO 01: o 3743 caiu para 2,5x a mediana (405 vs 160 kg; era 5,2x), mas ficou travado das 14h54 até 24h e sem trato — verificar com o Nelson.', priority: '🔴' },
         { client: 'Central Bela Vista/ Qualitas', desc: 'HCT-10: cochos 934 e 935 sem dado desde 11/12 (novo). HCT-09: cocho 1061 travado ~6h (13h14–19h13) e sem trato; plataformas 1154 +2,5% / 1153 −2,5% (29 animais), melhorando (estavam entre 3% e 4%) — verificar (sem resposta do cliente na sexta).', priority: '🔴' },
         { client: 'Eldorado', desc: 'RB 02: o cocho 2279 segue sem dado desde 09/12 (5º dia) — verificar se esse cocho 2279 está isolado.', priority: '🔴' },
-        { client: 'Baviera', desc: 'Curral 11: cocho 2322 travado ~14h30 (5h21–9h45, 10h56–13h27 e 16h06–23h42); Curral 13: 2332 travado das 14h17 até 24h — verificar.', priority: '🔴' },
       ],
       SCIENCE: [
         { client: 'CMA', desc: 'Fazenda inteira sem dado desde 30/11 (14º dia; segue sem dado hoje) — acompanhar a visita técnica prevista.', priority: '🔴' },
         { client: 'UFV DZO', desc: 'Animal Housing G4: bebedouro/plataforma 3848 sem dado desde 12/12 — verificar. Baia 02: T0 de 32% no bebedouro e 30% na plataforma.', priority: '🔴' },
         { client: 'IZ Nutrição', desc: 'Curral 04: T0 subiu para 14,0% no cocho (mais no 3212; era 9,0% no 3211) — verificar.', priority: '🔴' },
-        { client: 'EPAMIG (Getúlio Vargas)', desc: 'Curral 04: T0 de 6,3% no cocho, concentrado no 3676 (não é retirada de sobra), e 9,8% no bebedouro — verificar.', priority: '🔴' },
         { client: 'PROJETOPAC', desc: 'Curral Unificado: cocho 1142 sem dado desde 11/12 (o 2226 voltou) — verificar.', priority: '🔴' },
         { client: 'Campanelli', desc: 'EX.C 9: além da plataforma 2004 sem pesagem desde 09/12, os cochos 1991 (desde 10/12) e 1992 (desde 11/12) pararam — verificar (visita técnica prevista).', priority: '🔴' },
         { client: 'UFRGS', desc: 'Fazenda inteira sem dado desde 11/12 (2º dia sem dado ontem; segue sem dado hoje) — verificar (sem resposta do cliente na sexta sobre o T0).', priority: '🔴' },
@@ -375,7 +373,7 @@
         { client: 'Tarlim', desc: 'C01 e C02 seguem com animais chegando sem prova — cadastrar a prova assim que a planilha vier (sem resposta do cliente na sexta).', priority: '🟡' },
         { client: 'Nelore Uruçu', desc: 'Um animal sem dado — verificar. Conversar com o Reginaldo e falar pra ele sobre estender a adaptação devido a troca da dieta.', priority: '🟡' },
         { client: 'Nutritaurus', desc: 'Sem dados ainda — confirmar a data de início da prova do Milton (sem resposta na sexta).', priority: '🟡' },
-        { client: 'Baviera', desc: 'Acompanhar o animal com desempenho estranho que vimos na sexta.', priority: '🔴' },
+        { client: 'Baviera', desc: 'Curral 11: cocho 2322 travado ~14h30 (5h21–9h45, 10h56–13h27 e 16h06–23h42) — verificar; Curral 13: 2332 travado das 14h17 até 24h — verificar; Animal com desempenho estranho visto na sexta — acompanhar', priority: '🔴' },
         { client: 'Abba', desc: 'Seguem 31 animais com dado para 23 na prova, 13 TAGs pendentes e T0 de 28,2% no cocho (mais no 4208) — o cliente ainda não trocou as TAGs pelas AllFlex; cobrar o Vanderlei.', priority: '🔴' },
       ],
       BEEF: [
@@ -388,6 +386,7 @@
         { client: 'PROJETOPAC', desc: 'Curral 03 com 13 de 14 animais (falta o animal que trocou a TAG) — avaliar o encerramento da prova hoje, como previsto.', priority: '🔴' },
         { client: 'DSM Pasto', desc: '9 TAGs pendentes — acompanhar (numeração passada ao cliente na sexta).', priority: '🔴' },
         { client: 'Campus USP Fernando Costa', desc: 'T0 de 100% no cocho, bebedouro e plataforma nos 3 currais — parece TAG dos animais não cadastrada — conferir o cadastro da prova.', priority: '🟡' },
+        { client: 'EPAMIG (Getúlio Vargas)', desc: 'Curral 04: T0 de 6,3% no cocho, concentrado no 3676 (não é retirada de sobra) — verificar; Curral 04: T0 de 9,8% no bebedouro — verificar', priority: '🔴' },
       ],
     },
     Paulo: {
