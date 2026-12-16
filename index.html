@@ -354,7 +354,7 @@
         { client: 'UFPEL', desc: 'Curral Principal: cochos 1495 (12,0x a mediana; 1.254 vs 104 kg), 1494 (10,3x) e 1501 (3,3x) muito acima e 2519 a 0,3x; portas do 1495 e do 1494 com falha (25x e 16x) — verificar a calibração (novo).', priority: '🔴' },
         { client: 'PROJETOPAC', desc: 'Curral Unificado: cocho 1142 segue sem dado desde 11/12 (5º dia); o Roberto foi deslocado para outra demanda — verificar e, se ele não puder ir, pedir para deixar o 1142 vazio.', priority: '🔴' },
         { client: 'Campanelli', desc: 'EX.C 9: cochos 1991 (desde 10/12) e 1992 (desde 11/12) seguem sem dado, com T0 de 23% no bebedouro e 26% na plataforma e consumo 66% abaixo da média; EX.C 10: 1995 travado ~11h (11h20–15h36 e 17h16–24h); EX.B 1: 1999 travado ~16h40 (0h19–14h41, 15h35–16h42 e 17h25–18h38) — verificar (visita técnica prevista para quinta).', priority: '🔴' },
-        { client: 'DSM Pasto', desc: 'Currais 2, 3 e 4 pararam (18h09, 6h33 e 16h33) e seguem sem dado hoje (plataformas 1443 e 1451 e suplementos 1432 a 1436 e 1439 sem dado desde 14/12) — acompanhar a visita do Márcio na quinta (17/12; ver as baterias dos coletores).', priority: '🔴' },
+        { client: 'DSM Pasto', desc: 'Currais 2, 3 e 4 pararam (18h09, 6h33 e 16h33) e seguem sem dado hoje (plataformas 1443 e 1451 e suplementos 1432 a 1436 e 1439 sem dado desde 14/12) — acompanhar a visita do Márcio na quinta (17/12; ver as baterias dos coletores)', priority: '🔴' },
         { client: 'Water Beef', desc: 'A fazenda parou às 11h02 ontem, mas voltou hoje (pesagens desde as 7h42). Ontem foram só 44 pesagens (120 a 173 nos dias anteriores) — verificar se é o coletor ou se os animais deixaram de ir à plataforma.', priority: '🟡' },
         { client: 'Areão', desc: 'T0 alto no 708 (27,4% bebedouro / 35% plataforma), 709 (37,0% / 41%) e 710 (27,5% / 20%; novo) — verificar (sem resposta ontem).', priority: '🔴' },
       ],
@@ -363,13 +363,16 @@
       ],
     },
     Edgar: {
+      EFFICIENCY: [
+        { client: 'Warren Farm', desc: 'PEN 03: o cocho 2557 seguiu travando, ~6h40 ontem (7h23–10h05, 13h50–15h56 e 22h07–23h56; era ~7h45); PEN 04: plataformas 2567 +3,8% / 2566 −3,7% (36 animais); PEN 04: T0 de 6,9% no bebedouro', priority: '🔴' },
+      ],
       SCIENCE: [
         { client: 'IZ Nutrição', desc: 'Agendar a reunião com o pessoal da fazenda para amanhã e reunir também com o Paulo Bicalho.', priority: '🟡' },
       ],
     },
     Giovana: {
       EFFICIENCY: [
-        { client: 'Warren Farm', desc: 'O Rhys informou que os animais dos PENs 03 e 04 saíram dos testes (ontem ainda tiveram 50 e 47 animais com dado) — dar baixa em tudo.', priority: '🔴' },
+        { client: 'Warren Farm', desc: 'PENs 03 e 04: o Rhys informou que os animais saíram dos testes, o sistema foi desabilitado e na segunda (21/12) vão conferir e recalibrar; ontem ainda tiveram 50 e 47 animais com dado — dar baixa em tudo', priority: '🔴' },
         { client: 'Canaa', desc: 'Animais com dado: A0002 30 de 31, A0003 30 de 32, A0004 29 de 30, A0008 31 de 34 e A0011 61 de 63 — verificar.', priority: '🔴' },
         { client: 'Nelore Uruçu', desc: 'Curral 02 com 13 de 14 animais ontem — conferir.', priority: '🟡' },
         { client: 'Baviera', desc: 'Curral 12 com 47 de 48 (EAO C7203 sem dado desde 14/12) e Curral 13 com 49 para 48 — conferir as trocas entre os currais.', priority: '🟡' },
@@ -378,7 +381,7 @@
       BEEF: [
         { client: 'Varginha', desc: 'Lote 1 com 23 de 41 (era 27), Lote 2 com 16 de 38 (era 28), Lote 8 com 16 de 36 e Lote 3 com 25 de 26; Lotes 4 a 6 com mais animais que a prova (33/32, 28/24 e 32/26) e T0 de 21% a 80% nas plataformas — cobrar o Matheus (sem resposta ontem).', priority: '🔴' },
         { client: 'Agroporto', desc: '9 TAGs pendentes (3 no E11 e 2 em cada um dos E12, F11 e F12) e 2 a 4 animais faltando por curral (E10 com 80 para 79) — acompanhar a Naruana (ela ficou de olhar os animais).', priority: '🟡' },
-        { client: 'Frisia', desc: '39 TAGs pendentes (31 no B8); B6 com 32 de 65, B7 com 37 de 63 e B8 com 57 de 81 animais — aguardar o cliente.', priority: '🟡' },
+        { client: 'Frisia', desc: '39 TAGs pendentes (31 no B8); B6 com 32 de 65 (parou às 19h50 e voltou à 0h28), B7 com 37 de 63 e B8 com 57 de 81 animais — aguardar o cliente', priority: '🟡' },
         { client: 'São Miguel', desc: '4 TAGs pendentes e 35 animais para 30 na prova; a Maryelle confirmou que os animais a mais entraram e ficou de mandar a planilha — cobrar a planilha.', priority: '🟡' },
         { client: 'Santa Tereza', desc: 'Curral 02 com 28 de 30 animais e 2 TAGs pendentes — conferir com o Leandro se é troca de TAG.', priority: '🟡' },
       ],
@@ -386,7 +389,7 @@
         { client: 'CMA', desc: 'CIP3 com 46 de 58 animais e 46 TAGs pendentes (T0 de 49% na plataforma), CIP2 com 51 TAGs pendentes e CIP7 com 9 de 52 animais — conferir o cadastro das TAGs.', priority: '🔴' },
         { client: 'PROJETOPAC', desc: 'Curral 03: experimento encerrado — dar baixa.', priority: '🔴' },
         { client: 'UFRGS', desc: 'Fazenda sem dado desde 11/12; o Lucas disse ao Pedro que o experimento acabou — dar baixa depois da confirmação na daily de hoje.', priority: '🟡' },
-        { client: 'DSM Pasto', desc: '3 TAGs pendentes; o cliente identificou os animais e ficou de enviar as informações — acompanhar.', priority: '🔴' },
+        { client: 'DSM Pasto', desc: 'Currais 1, 5 e 6 com 12, 16 e 12 de 20 animais — acompanhar a visita do Márcio na quinta (17/12); 3 TAGs pendentes; o cliente identificou os animais e ficou de enviar as informações — acompanhar', priority: '🔴' },
       ],
     },
     Paulo: {
