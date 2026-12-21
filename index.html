@@ -337,75 +337,42 @@
 <script>
   // ─── DATA ───────────────────────────────────────────────────────────────────
   const TASKS = {
-    Pedro: {
-      EFFICIENCY: [
-        { client: 'Nelore Confiança', desc: 'C-02: cocho 1800 segue travado, ~7h55 ontem (9h33–15h11 e 20h11–22h27; era ~6h50), e agora também o 3448 (~5h35: 11h20–13h56, 18h45–20h04 e 21h07–22h47; novo). T0 de 10,5% no cocho do C-01 (mais no 3445) e 7,8% no C-02 (mais no 1801; novo) — verificar (marcou concluído ontem, mas o 1800 segue travando).', priority: '🔴' },
-        { client: 'Tarlim', desc: 'C03 sem dado desde 14/12 (4º dia; registrado ontem no Teams) — verificar.', priority: '🔴' },
-        { client: 'Canaa', desc: 'A0002: T0 de 27,4% no cocho (mais no 1511; era 31,0%) e 1512 sem dado desde 15/12 (era 0 kg); A0003: 1513 sem dado desde 15/12; A0004: T0 de 11,1% no cocho (mais no 1520, que está fechado para conserto; era 5,1%); A0006: T0 de 5,7% no cocho (mais no 1527; novo) e 1526 a 0,4x a mediana (34 vs 94 kg; era 0,1x); A0008: cochos 1536 e 5029 e plataforma 1610 sem dado desde 15/12 (T0 de 63% na plataforma); A0011: 4252 travado ~9h40 (9h01–18h43), a 0,2x a mediana (28 vs 129 kg) e sem trato (novo). Resolveu: 1532, 1529, 1514, 1520 e 1534 sem travamento; no A0007 só o 1530 travou ~1h05 (9h44–10h50). Consumo caiu 27% no A0002, 24% no A0003 e 35% no A0008, junto com os cochos sem dado. O Rafael sai de férias na semana que vem e fica o Lobinho — verificar.', priority: '🔴' },
-        { client: 'JBJ', desc: 'INTERGADO 01 e 02 seguem sem nenhum dado (último em 14/12; 3º dia; coletor 271 desconectado), com os INTERGADO 03 e 04 transmitindo. Resolveu: 3724 sem travamento ontem. Quando voltar, confirmar se o Nelson isolou o 3743 e o 3756 — verificar com o Nelson (sem resposta ontem).', priority: '🔴' },
-        { client: 'Chapadão', desc: '02 - CAPM: plataforma 3784 pesando perto de zero (mediana 0,0 kg) e T0 de 82% na plataforma (novo); os 49 animais seguem com dado no cocho, mas o consumo caiu 16% (17,5 vs 20,8 kg/animal) — verificar.', priority: '🔴' },
-        { client: 'Central Bela Vista/ Qualitas', desc: 'HCT-09: curral sem nenhum dado ontem (cochos 1060 a 1064 e plataformas 1153 e 1154; último em 15/12) e segue sem dado hoje; plataformas 1154 +4,0% / 1153 −3,8% no dia 14 (29 animais). HCT-10: cochos 934 e 935 seguem sem dado desde 11/12 (6º dia) e as plataformas 944 e 945 ficaram sem dado ontem (último em 15/12; novo). Resolveu: 3338 (HCT-02) sem travamento. O coletor 3 estava ligando e desligando sozinho — verificar com o Jean.', priority: '🔴' },
-        { client: 'Calidad', desc: 'CR02: travamentos curtos no 1696 (~1h05: 2h10–3h15), 1697 (~1h15: 15h09–16h26) e 1695 (~1h: 17h25–18h25); o T0 no cocho caiu para 3,5% (era 5,8%) — verificar.', priority: '🔴' },
-        { client: 'Eldorado', desc: 'RB 02: plataformas 2284 +5,9% / 2283 −5,5% (49 animais; vêm abrindo desde 12/12; novo); cocho 2273 travado ~3h55 (9h04–11h08 e 12h15–14h13; era ~6h20) e 2279 ~2h25 (11h48–14h11; novo) — verificar.', priority: '🔴' },
-        { client: 'Baviera', desc: 'Curral 12: T0 de 5,3% no cocho (mais no 2326; novo) — verificar.', priority: '🔴' },
-        { client: 'Abba', desc: 'T0 no cocho voltou a subir para 14,0% (mais no 4208; era 5,1%) e 7,3% no bebedouro — verificar.', priority: '🔴' },
-      ],
-      SCIENCE: [
-        { client: 'CMA', desc: 'CIP4 e CIP5 pararam de transmitir de manhã (7h20 e 7h41) e seguem sem dado hoje; CIP6 parou às 19h26 e voltou à 0h18. CIP4: 2360 sem dado desde 15/12 e T0 de 8,1% no cocho (mais no 2359); CIP5: 2354 travado ~3h05 (1h11–3h08 e 6h39–7h47) e plataformas 2170 +3,2% / 2169 −3,1% (31 pares em 7 dias); CIP6: T0 de 5,5% no cocho (mais no 2350). Resolveu: 2352 sem travamento — verificar.', priority: '🔴' },
-        { client: 'UFV DZO', desc: 'O 3848 do Animal Housing G4 segue sem dado (bebedouro e plataforma, último em 14/12; 3º dia) — verificar.', priority: '🔴' },
-        { client: 'Pasto IZ', desc: 'Prova começou ontem (1º dia). Bebedouro/plataforma sem dado ontem no 3526 (M1 - Piquete 02), 3523 (M1 - Piquete 04), 3541 (M2 - Piquete 06) e 3538 (M2 - Piquete 08; último em 15/12) e no 3552 (M3 - Piquete 11; último em 09/12); M2 - Piquete 07 com T0 de 100% no bebedouro e na plataforma; M3 - Piquete 10 parou às 18h53 e voltou à 0h55 — verificar.', priority: '🔴' },
-        { client: 'UFPEL', desc: 'Curral Principal: cochos 1495 (6,1x a mediana; 750 vs 123 kg; era 12,0x), 1501 (4,8x) e 1494 (3,3x) seguem muito acima; 5169 e 5170 em 0 kg e sem trato (novo); portas com falha no 1495 (16x), 1500 (14x), 1501 (13x), 5170 (11x), 1494 e 5033 (10x) — verificar a calibração.', priority: '🔴' },
-        { client: 'PROJETOPAC', desc: 'A fazenda parou de transmitir às 10h15 ontem e segue sem dado hoje (novo). Curral Unificado: cocho 1142 segue sem dado desde 11/12 (6º dia) e 1146 a 0,3x a mediana (11 vs 32 kg) — verificar.', priority: '🔴' },
-        { client: 'Campanelli', desc: 'EX.C 9: cochos 1991 e 1992 voltaram a ter dado, mas sem trato registrado; plataforma 2004 sem dado desde 15/12 (novo) e T0 de 6,6% no bebedouro. EX.C 10: 1995 travado ~7h45 (1h41–6h15 e 7h14–10h23; era ~11h). EX.A 1: 2001 a 2,3x a mediana (191 vs 84 kg) e EX.B 1: 1998 a 2,1x (226 vs 110 kg) (novos). Resolveu: 1999 sem travamento — acompanhar a visita técnica de hoje.', priority: '🔴' },
-        { client: 'DSM Pasto', desc: 'Resolveu em parte: Currais 2, 3 e 4 voltaram ontem, mas os Currais 1, 2, 3 e 5 pararam entre 17h11 e 18h01 (1 e 5 voltaram de madrugada; 2 e 3 seguem sem dado hoje) — acompanhar a visita do Márcio hoje (ver as baterias dos coletores).', priority: '🔴' },
-        { client: 'Water Beef', desc: 'A fazenda parou às 19h56 ontem e ainda está sem dado hoje (46 animais com dado até então) — verificar.', priority: '🟡' },
-        { client: 'UFSM', desc: 'Dados recebidos só até 9h23 (a fazenda costuma enviar com até 24 h de atraso); nesse período o 4689 ficou sem dado (último em 15/12) e o 4690 em 0 kg — conferir quando completar o envio.', priority: '🟡' },
-        { client: 'Areão', desc: '707 parou às 8h51 e segue sem dado hoje (novo); T0 alto no 708 (33,9% bebedouro / 39% plataforma), 709 (34,9% / 37%) e 710 (46,5% / 29%; 10 de 16 animais) — verificar (sem resposta ontem).', priority: '🔴' },
-      ],
-    },
-    Edgar: {
-      EFFICIENCY: [
-        { client: 'Nelore Mafra', desc: 'O banco segue sem nenhum registro depois de 13/12 (último envio recebido em 15/12 às 11h10; 4º dia) — o Edelson vai nos mandar os dados do cartão.', priority: '🟡' },
-      ],
-      SCIENCE: [
-        { client: 'IZ Nutrição', desc: 'Reunião hoje com o pessoal da fazenda e com o Paulo Bicalho.', priority: '🟡' },
-      ],
-    },
+    Pedro: {},
+    Edgar: {},
     Giovana: {
       EFFICIENCY: [
-        { client: 'Warren Farm', desc: 'Os 49 animais do PEN 01 apareceram em outro curral ontem e o PEN 01 segue com 49 animais com dado — conferir com o Rhys se entrou lote novo.', priority: '🟡' },
-        { client: 'Canaa', desc: 'Animais com dado: A0002 30 de 31, A0004 29 de 30, A0008 32 de 34 e A0011 61 de 63 (A0003 normalizou) — verificar.', priority: '🔴' },
-        { client: 'Nelore Uruçu', desc: 'Curral 02 com 15 animais com dado para 12 na prova e 2 TAGs pendentes (ontem eram 13 de 14) — conferir o cadastro.', priority: '🟡' },
-        { client: 'Baviera', desc: 'Curral 12 com 47 de 48 e Curral 13 com 49 para 48 — conferir as trocas entre os currais.', priority: '🔴' },
-        { client: 'Abba', desc: '31 animais com dado para 26 na prova e 4 TAGs pendentes (eram 8) — verificar.', priority: '🔴' },
+        { client: 'Warren Farm', desc: 'PEN 03 segue recebendo dados sem prova (prova encerrada em 15/12; o PEN 04 parou de enviar em 18/12); o Rhys ficou de conferir e recalibrar hoje (21/12). Os 49 animais do PEN 01 seguem aparecendo também em outro curral — conferir com o Rhys se entrou lote novo', priority: '🟡' },
+        { client: 'Nelore Confiança', desc: 'C-02: 1800 segue travado, ~6h30 ontem (8h44–10h38, 18h16–19h39 e 19h56–23h08; era ~7h55), e o 3448 ~5h25 (10h07–11h14, 11h14–13h53 e 16h05–17h42; era ~5h35). T0 no cocho do C-02 subiu para 20,3% (mais no 1801; era 7,8%). C-01: 1792 travado ~1h15 (7h06–8h21; novo). Os dois cochos do C-02 seguiram travando no domingo — verificar.', priority: '🔴' },
+        { client: 'Canaa', desc: 'A0002: 1511 sem dado desde 17/12 (era o cocho com mais T0); 1509 travado ~2h05 (13h55–16h01) e 1510 ~1h15 (14h47–16h01). A0003: 1514 travado ~4h55 (10h16–12h50 e 14h26–16h46). A0004: T0 de 13,2% no cocho (mais no 1519; era 11,1%), 1520 a 0,3x a mediana (22 vs 70 kg) e travado ~3h05 (14h51–17h55), 1517 travado ~3h15 (9h35–11h44 e 14h10–15h15). A0005: 1522 travado ~13h25 (9h18–12h35, 12h54–18h04 e 19h02–24h00) e a 0,3x a mediana (31 vs 91 kg). A0006: 1525 e 1526 sem dado desde 17/12; T0 de 4,6% no cocho e 31% na plataforma. A0007: 1529 travado ~13h50, 1532 ~12h05 e 1530 ~8h (voltaram a travar). A0008: plataformas 1599 e 1610 sem dado desde 16 e 15/12 (nenhum animal pesado ontem), T0 de 7,7% no cocho (mais no 1535) e 1534 travado ~11h25 (5h37–17h04), a 0,2x a mediana e sem trato. A0011: plataformas 4259 +17,3% / 4260 −14,7% (10 animais; voltaram a abrir em 17/12 e passam de 13% desde 18/12; ver gráfico; novo). O Rafael está de férias e fica o Lobinho — verificar. Animais com dado: A0004 28 de 30, A0006 31 de 33, A0008 30 de 34 e A0011 61 de 63 — verificar.', priority: '🔴' },
+        { client: 'JBJ', desc: 'INTERGADO 01 e 02 seguem sem nenhum dado (último em 14/12; 7º dia; coletor 271 desconectado), com os INTERGADO 03 e 04 transmitindo — verificar com o Nelson. Quando voltar, confirmar se o 3743 e o 3756 foram isolados.', priority: '🔴' },
+        { client: 'Chapadão', desc: '02 - CAPM: plataforma 3784 sem dado desde 17/12. A outra plataforma pesou 45 dos 49 animais e o cocho segue com os 49 — verificar.', priority: '🔴' },
+        { client: 'Central Bela Vista/ Qualitas', desc: 'HCT-09 segue sem nenhum dado (Coletor 241 sem comunicação). Plataformas 3320 +4,2% / 3321 −4,1% em 19/12 (33 animais; entre 3,5% e 4,8% desde 11/12; ver gráfico). O coletor 3 estava ligando e desligando sozinho — verificar com o Jean.', priority: '🔴' },
+        { client: 'Nelore Uruçu', desc: 'Curral 02: plataformas 4812 +4,6% / 4811 −4,4% (10 animais; abrindo desde 15/12, com pico de 11,1% em 17/12; ver gráfico) — verificar. Curral 02 com 13 animais com dado para 12 na prova (era 15) e sem TAG pendente; consumo caiu 27% (14,4 vs 19,7 kg/animal) e cochos vazios ~14 h em média nos dois currais — conferir o cadastro e o trato.', priority: '🔴' },
+        { client: 'Eldorado', desc: 'RB 02: plataformas 2284 +9,6% / 2283 −8,8% (48 animais; vêm abrindo desde 12/12 e passam de 8% desde 17/12; ver gráfico); cocho 2274 a 2,9x a mediana (468 vs 163 kg; novo) — verificar', priority: '🔴' },
+        { client: 'Baviera', desc: 'Curral 12: T0 no cocho subiu para 8,0% (mais no 2326). Curral 11: 2318 travado ~1h15 (17h38–18h52; novo) — verificar. Curral 12 com 46 de 47 e Curral 13 com 49 para 48: foi concluído que um animal saiu do 12 e que o 13 tem um animal fora da prova com registro — ajustar o cadastro das provas.', priority: '🔴' },
+        { client: 'Abba', desc: 'T0 no cocho disparou para 56,6% — verificar. Consumo caiu 29% (5,4 vs 7,6 kg/animal). Agora 27 com dado para 26 na prova — conferir o animal a mais.', priority: '🔴' },
+        { client: 'Agropecuária HB', desc: 'Prova iniciada. INTERGADO 06: 3123 travado ~6h05 (6h43–8h11 e 11h51–16h30) — verificar. INTERGADO 01 com 45 de 47, 05 com 32 de 33 e 03 com 43 para 41 — verificar.', priority: '🔴' },
       ],
       BEEF: [
-        { client: 'Varginha', desc: 'Lote 1 com 27 de 41 (era 23), Lote 2 com 22 de 38 (era 16), Lote 8 com 16 de 36 e Lote 7 com 32 de 36 (novo); Lotes 3 a 6 com mais animais que a prova (30/26, 33/32, 30/24 e 33/26) e T0 de 22% a 78% nas plataformas — cobrar o Matheus.', priority: '🔴' },
-        { client: 'Agroporto', desc: '8 TAGs pendentes (2 em cada um dos E11, E12, F11 e F12) e 1 a 4 animais faltando por curral (E11 76/80, F10 77/80, F11 75/79); E10 normalizou (79/79) — acompanhar a Naruana.', priority: '🟡' },
-        { client: 'Frisia', desc: '41 TAGs pendentes (33 no B8); B6 com 32 de 65, B7 com 39 de 63 e B8 com 61 de 81 animais — aguardar o cliente.', priority: '🟡' },
-        { client: 'São Miguel', desc: '4 TAGs pendentes e 35 animais para 30 na prova — cobrar a planilha da Maryelle.', priority: '🟡' },
-        { client: 'Santa Tereza', desc: 'Curral 02 segue com 28 de 30 animais e 2 TAGs pendentes — conferir com o Leandro se é troca de TAG.', priority: '🟡' },
+        { client: 'Varginha', desc: 'Lotes 2, 3, 6 e 7 ficaram com 0 animais identificados ontem e T0 de 100% na plataforma (eram 22 de 38 no Lote 2 e 32 de 36 no Lote 7) — parece falha de leitura de TAG; Verificar com o Matheus. Lote 1 com 32 de 41 (era 27) e Lote 8 com 16 de 36; Lotes 4 e 5 com mais animais que a prova (33/32 e 30/24) e T0 de 28% e 79% nas plataformas — cobrar o Matheus (ainda no processo).', priority: '🔴' },
+        { client: 'Agroporto', desc: 'Seguem faltando de 1 a 4 animais por curral (E11 76/80, E12 83/85, F10 77/80, F11 75/79, F12 80/81); E10 completo (79/79) — acompanhar a Naruana.', priority: '🟡' },
+        { client: 'Frisia', desc: '42 TAGs pendentes (34 no B8); B6 com 31 de 65, B7 com 38 de 63 (parou às 19h25 e voltou à 0h23) e B8 com 63 de 81 — aguardar o cliente (sem resposta).', priority: '🟡' },
+        { client: 'São Miguel', desc: 'Segue com 4 TAGs pendentes e 35 animais para 30 na prova — cobrar a planilha da Maryelle (sem resposta).', priority: '🟡' },
+        { client: 'Santa Tereza', desc: 'Curral 02 segue com 28 de 30 animais e 2 TAGs pendentes — conferir com o Leandro se é troca de TAG (ainda no processo).', priority: '🟡' },
       ],
       SCIENCE: [
-        { client: 'CMA', desc: 'CIP3 com 47 de 58 animais e 47 TAGs pendentes (T0 de 52% na plataforma), CIP2 com 51 TAGs pendentes e CIP7 com 15 de 52 animais (era 9) — conferir o cadastro das TAGs.', priority: '🔴' },
-        { client: 'Pasto IZ', desc: 'Cochos vazios de 12 a 17 h em média em 8 piquetes — orientar o cliente sobre o trato.', priority: '🔴' },
-        { client: 'PROJETOPAC', desc: 'Curral 03: experimento encerrado e seguem chegando dados sem prova — dar baixa.', priority: '🔴' },
-        { client: 'UFRGS', desc: 'Não aparece mais no painel (sem prova vigente nem dado) — confirmar se a baixa foi feita.', priority: '🟡' },
-        { client: 'DSM Pasto', desc: 'Animais normalizaram (20 a 22 por curral), mas os Currais 2, 3, 4 e 6 estão acima da prova (22/20, 21/16, 21/20 e 21/20) e há TAGs pendentes em todos (5 no Curral 5 e 4 no 6) — acompanhar (o cliente ficou de enviar as informações).', priority: '🔴' },
-      ],
-      SUÍNOS: [
-        { client: 'NEPSUI', desc: 'Resolveu: os dados voltaram ontem (gestação e maternidade). Gestação Baia 01 com 5 animais e 5 TAGs pendentes, com a prova cadastrada para 0 animais — conferir o cadastro com a Sara.', priority: '🟡' },
-      ],
-    },
-    Paulo: {
-      EFFICIENCY: [
-        { client: 'Agropontieri', desc: 'Nova prova começou ontem, mas no banco ainda não há prova vigente (a última terminou em 05/12) e os dados estão chegando sem prova — cadastrar a prova.', priority: '🟡' },
-      ],
-      SCIENCE: [
-        { client: 'IZ Nutrição', desc: 'Verificar se os dados de 13 e 14/12 reprocessaram.', priority: '🟡' },
-        { client: 'Pasto IZ', desc: 'O M3 - Piquete 09 aparece com duas provas cadastradas e as provas estão com início em 2025 — conferir o cadastro.', priority: '🔴' },
+        { client: 'CMA', desc: 'CIP4, CIP5 e CIP6 ficaram sem nenhum dado ontem e seguem sem dado hoje (últimos envios entre 15 e 19/12; o CIP6 é novo); no CIP5 as plataformas 2170/2169 vinham +3,2% / −3,1% — verificar (ainda no processo). CIP3 com 47 de 58 animais e 47 TAGs pendentes (T0 de 61% na plataforma), CIP2 com 51 TAGs pendentes e CIP7 com 19 de 52 (era 15) e 19 pendentes — conferir o cadastro das TAGs (ainda no processo).', priority: '🔴' },
+        { client: 'Cachoeira 2B', desc: 'Lactação 01: 2197 travado ~1h30 (8h37–10h09) e sem trato registrado — verificar.', priority: '🔴' },
+        { client: 'IntegralMix', desc: 'Mineral Único sem nenhum dado desde 19/12 às 5h18, o coletor do Mineral Único sem internet. Dieta Total 02: T0 de 5,3% no cocho, 85% dele no 4194 (41,6 kg)— verificar.', priority: '🔴' },
+        { client: 'IZ Nutrição', desc: 'Currais 01 e 02 sem nenhum dado desde 18/12 (cochos, bebedouros e plataformas); em 18/12 o Edgar avisou que não conectou de novo, com coletor novo; Currais 03 e 04 transmitindo — verificar. Verificar se os dados de 13 e 14/12 reprocessaram.', priority: '🔴' },
+        { client: 'Pasto IZ', desc: 'Seguem sem pesagem o 3526 (M1 - Piquete 02, com T0 de 100% no bebedouro e na plataforma) e o 3552 (M3 - Piquete 11); pesagem parcial no M1 - Piquete 03 (2 de 6), M2 - Piquete 05 (1 de 6) e M2 - Piquete 07 (3 de 7). T0 de 13,4% no cocho do M4 - Piquete 14 (3570) e 5,7% no M3 - Piquete 09 (3197) — verificar. Contagens fora da prova: M3 - Piquete 10 com 6 para 3, Piquete 11 com 8 para 6, Piquete 12 com 7 de 11, M4 - Piquete 13 com 7 para 6 e Piquete 16 com 6 para 5; o M3 - Piquete 09 segue com duas provas — conferir o cadastro', priority: '🔴' },
+        { client: 'UFPEL', desc: 'Curral Principal: 5169 e 5170 seguem em 0–1 kg e sem trato — verificar a calibração (ainda não atuou).', priority: '🔴' },
+        { client: 'PROJETOPAC', desc: 'Curral Unificado: T0 de 5,3% no cocho (espalhado; mais no 2224, 34% do T0) — verificar.', priority: '🔴' },
+        { client: 'DSM Pasto', desc: 'Currais 3 e 4 sem nenhum dado ontem (último em 18–19/12) e os Currais 1, 2, 5 e 6 pararam às 17h59; nenhum voltou até agora. Plataformas 1446 e 1447 (Curral 5) e 1444 (Curral 6) sem dado desde 19/12 — verificar com o Márcio (baterias dos coletores). Aguardando a planilha do cliente (ainda no processo).', priority: '🔴' },
+        { client: 'UFSM', desc: 'Fazenda sem nenhum dado desde 16/12 (5º dia; cochos, bebedouro e plataforma) — verificar.', priority: '🔴' },
       ],
     },
+    Paulo: {},
   };
 
   const STATUS_OPTIONS = [
